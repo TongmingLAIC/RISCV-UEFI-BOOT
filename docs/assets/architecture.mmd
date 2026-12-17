@@ -1,0 +1,20 @@
+flowchart TB
+    accTitle: Boot control and resident SBI calls
+    Q["QEMU virt  ·  RV64<br/>Firmware, Loader, FV and boot media"]
+    M["M-mode  /  RustSBI or OpenSBI<br/>Resident SBI firmware"]
+    L["S-mode  /  RustLoader<br/>Memory layout, Core PE and HOB list"]
+    D["Patina RV64 DXE Core<br/>S-mode  ·  UEFI services"]
+    V["FV drivers<br/>EDK II and platform drivers"]
+    B["UEFI Boot Manager  /  BdsDxe<br/>Select a boot option"]
+    H["UEFI Shell<br/>Interactive application"]
+    K["Linux EFI Stub → kernel<br/>User space via /init"]
+    Q --> M
+    M -->|hart ID + DTB| L
+    L -->|HOBs| D
+    D --> V
+    D -->|BDS entry| B
+    V -->|Boot options| B
+    B --> H
+    B --> K
+    D -.->|TIME| M
+    K -.->|HSM| M

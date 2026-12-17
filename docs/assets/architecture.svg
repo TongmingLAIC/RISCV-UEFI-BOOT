@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="728" viewBox="0 0 760 728" role="img" aria-labelledby="title">
+<title id="title">Boot control and resident SBI calls</title>
+<defs><marker id="tip" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#111"/></marker></defs>
+<rect width="760" height="728" rx="12" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#111">
+<rect x="116" y="22" width="468" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="350.0" y="53" font-size="20" font-weight="700" fill="#111">QEMU virt  ·  RV64</text>
+<text x="350.0" y="80" font-size="18" font-weight="400" fill="#111">Firmware, Loader, FV and boot media</text>
+<rect x="116" y="134" width="468" height="76" rx="7" fill="#111" stroke="#111" stroke-width="2"/>
+<text x="350.0" y="165" font-size="20" font-weight="700" fill="white">M-mode  /  RustSBI or OpenSBI</text>
+<text x="350.0" y="192" font-size="18" font-weight="400" fill="white">Resident SBI firmware</text>
+<rect x="116" y="263" width="468" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="350.0" y="294" font-size="20" font-weight="700" fill="#111">S-mode  /  RustLoader</text>
+<text x="350.0" y="321" font-size="18" font-weight="400" fill="#111">Memory layout, Core PE and HOB list</text>
+<rect x="24" y="391" width="316" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="182.0" y="422" font-size="20" font-weight="700" fill="#111">Patina RV64 DXE Core</text>
+<text x="182.0" y="449" font-size="18" font-weight="400" fill="#111">S-mode  ·  UEFI services</text>
+<rect x="370" y="391" width="314" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="527.0" y="422" font-size="20" font-weight="700" fill="#111">FV drivers</text>
+<text x="527.0" y="449" font-size="18" font-weight="400" fill="#111">EDK II and platform drivers</text>
+<rect x="116" y="518" width="468" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="350.0" y="549" font-size="20" font-weight="700" fill="#111">UEFI Boot Manager  /  BdsDxe</text>
+<text x="350.0" y="576" font-size="18" font-weight="400" fill="#111">Select a boot option</text>
+<rect x="24" y="632" width="258" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="153.0" y="663" font-size="20" font-weight="700" fill="#111">UEFI Shell</text>
+<text x="153.0" y="690" font-size="18" font-weight="400" fill="#111">Interactive application</text>
+<rect x="312" y="632" width="372" height="76" rx="7" fill="white" stroke="#111" stroke-width="2"/>
+<text x="498.0" y="663" font-size="20" font-weight="700" fill="#111">Linux EFI Stub → kernel</text>
+<text x="498.0" y="690" font-size="18" font-weight="400" fill="#111">User space via /init</text>
+<path d="M350 98 V133" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M350 210 V262" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<text x="429" y="242" font-size="17" font-weight="400" fill="#111">hart ID + DTB</text>
+<path d="M182 339 V390" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<text x="218" y="371" font-size="17" font-weight="400" fill="#111">HOBs</text>
+<path d="M340 429 H369" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M182 467 V517" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<text x="237" y="498" font-size="17" font-weight="400" fill="#111">BDS entry</text>
+<path d="M527 467 V517" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<text x="462" y="498" font-size="17" font-weight="400" fill="#111">Boot options</text>
+<path d="M185 594 V631" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M505 594 V631" fill="none" stroke="#111" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M24 426 H12 V172 H115" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#tip)"/>
+<text x="59" y="154" font-size="17" font-weight="700" fill="#111">TIME</text>
+<path d="M684 670 H736 V172 H585" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#tip)"/>
+<text x="665" y="154" font-size="17" font-weight="400" fill="#111">HSM</text>
+</g></svg>

@@ -1,0 +1,22 @@
+sequenceDiagram
+    accTitle: Linux boot sequence on QEMU virt
+    participant S as SBI
+    participant L as RustLoader
+    participant D as DXE + BDS
+    participant K as Stub + Linux
+    Note over S,L: SBI initializes M-mode
+    S->>L: hart ID + DTB
+    Note over S,L: Loader reads DTB, plans RAM
+    Note over S,L: Load Core and apply DIR64
+    Note over S,L: Build HOBs with FV address
+    L->>D: EFI entry with HOBs
+    Note over D,K: DXE sets up CPU and GCD
+    Note over D,K: Dispatch DXE drivers
+    Note over D,K: BDS selects Linux
+    D->>K: Load + start EFI
+    K->>D: Get DTB and initrd
+    K->>D: ExitBootServices
+    D-->>K: EFI_SUCCESS
+    Note over D,K: Stub enters kernel
+    K->>S: SBI HSM for secondary harts, if present
+    Note over D,K: Linux starts /init

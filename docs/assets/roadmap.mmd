@@ -1,0 +1,9 @@
+flowchart TB
+    accTitle: Planned work
+    N0["Publish the baseline<br/>Pair sources, tools and a QEMU boot recipe"]
+    N1["Maintain the firmware stack<br/>RustLoader, Patina updates and EFI drivers"]
+    N0 --> N1
+    N2["Expand the test matrix<br/>SBI alternatives, OS images and boards"]
+    N1 --> N2
+    N3["Automate regression tests<br/>Check Shell, EFI handoff and Linux user space"]
+    N2 --> N3
