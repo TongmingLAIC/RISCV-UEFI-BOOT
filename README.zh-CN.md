@@ -88,6 +88,6 @@ EFI Stub 是 Linux 的一部分。它获取启动 hart ID，从配置表读取�
 
 ### 致谢与许可
 
-启动链基于 [RustSBI](https://github.com/rustsbi/rustsbi)、[OpenSBI](https://github.com/riscv-software-src/opensbi)、[Patina](https://github.com/OpenDevicePartnership/patina)、[EDK II](https://github.com/tianocore/edk2)（`edk2-stable202505`）及 [corosensei](https://github.com/Amanieu/corosensei)。[QEMU](https://www.qemu.org/)、[Linux](https://www.kernel.org/)、musl 和 [BusyBox](https://busybox.net/) 提供模拟器及客体环境。静态徽标来自 [Shields.io](https://shields.io/)。
+本项目自主开发的代码及文档采用 [Apache License 2.0](LICENSE) 开源许可证，除非另有明确说明。
 
-公开项目的自有许可待确认。第三方版权及许可沿用各项目声明，包括 Patina 的 Apache-2.0、RustSBI 的 MulanPSL-2.0 或 MIT、OpenSBI 的 BSD-2-Clause，以及 EDK II 的 BSD-2-Clause-Patent 和逐文件条款。
+第三方组件的版权及许可遵循各自上游项目的声明，包括 Patina 的 Apache-2.0、RustSBI 的 MulanPSL-2.0 或 MIT、OpenSBI 的 BSD-2-Clause，以及 EDK II 的 BSD-2-Clause-Patent 和逐文件许可条款。
