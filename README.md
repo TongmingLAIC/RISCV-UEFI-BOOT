@@ -62,7 +62,7 @@ The recorded development matrix covers **QEMU 10.2.4 virt/TCG, 512 MiB, 1, 2 or 
 | --- | --- | --- |
 | RustSBI | Prototyper dynamic, banner 0.4.1, `ee559644`, QEMU virt | **Main path** · Shell, EFI Stub, kernel and user space verified in development. |
 | OpenSBI | Generic `FW_DYNAMIC` v1.7, `a32a9106`, QEMU virt | **Verified alternative** · Same endpoints with a source-built image. Earlier prebuilt images have separate provenance. |
-| SeSBI | Version and platform undecided | **developing**  |under developing|
+| SeSBI | Version and platform undecided | **developing**  |
 
 | Target | Status | Boot interface or remaining work |
 | --- | --- | --- |
