@@ -62,7 +62,7 @@ EFI Stub 是 Linux 的一部分。它获取启动 hart ID，从配置表读取�
 | --- | --- | --- |
 | RustSBI | Prototyper dynamic，横幅 0.4.1，`ee559644`，QEMU virt | **主线** · 开发环境已验证 Shell、EFI Stub、内核和用户空间。 |
 | OpenSBI | Generic `FW_DYNAMIC` v1.7，`a32a9106`，QEMU virt | **已验证的替代路径** · 源码构建的映像到达相同终点。早期预编译映像的来源需单独核对。 |
-| SeSBI | 版本与平台待定 | **开发中**  | 正在开发 |
+| SeSBI | 版本与平台待定 | **开发中**  |
 
 | 目标 | 状态 | 启动接口或待办事项 |
 | --- | --- | --- |
